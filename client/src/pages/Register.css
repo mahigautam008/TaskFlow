@@ -1,0 +1,211 @@
+.register{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:30px;
+
+background:linear-gradient(135deg,#08111F,#0F172A,#16263B);
+
+}
+
+.overlay{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.registerCard{
+
+width:450px;
+
+padding:45px;
+
+background:rgba(20,31,48,.95);
+
+backdrop-filter:blur(18px);
+
+border-radius:28px;
+
+border:1px solid rgba(6,182,212,.25);
+
+box-shadow:0 25px 70px rgba(6,182,212,.12);
+
+animation:fade .5s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px) scale(.97);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+.registerCard h1{
+
+text-align:center;
+
+font-size:46px;
+
+color:#06B6D4;
+
+margin-bottom:10px;
+
+letter-spacing:1px;
+
+}
+
+.registerCard h2{
+
+text-align:center;
+
+font-size:26px;
+
+font-weight:700;
+
+color:#F8FAFC;
+
+margin-bottom:10px;
+
+}
+
+.registerCard p{
+
+text-align:center;
+
+color:#94A3B8;
+
+margin-bottom:30px;
+
+line-height:1.6;
+
+}
+
+.registerCard form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.registerCard input{
+
+padding:16px;
+
+border:1px solid #243449;
+
+border-radius:16px;
+
+background:#0B1220;
+
+color:#F8FAFC;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+.registerCard input::placeholder{
+
+color:#64748B;
+
+}
+
+.registerCard input:focus{
+
+outline:none;
+
+border-color:#06B6D4;
+
+box-shadow:0 0 0 4px rgba(6,182,212,.15);
+
+}
+
+.registerCard button{
+
+padding:16px;
+
+border:none;
+
+border-radius:16px;
+
+font-size:16px;
+
+font-weight:600;
+
+color:white;
+
+background:linear-gradient(135deg,#06B6D4,#0891B2);
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.registerCard button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 15px 35px rgba(6,182,212,.35);
+
+}
+
+.bottom{
+
+margin-top:30px;
+
+text-align:center;
+
+color:#94A3B8;
+
+}
+
+.bottom span{
+
+margin-left:8px;
+
+color:#06B6D4;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.bottom span:hover{
+
+color:#67E8F9;
+
+}
